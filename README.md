@@ -17,6 +17,7 @@ Archivia remplace les archives papier et les dossiers dispersés d'un cabinet pa
 - 📱 **Connexion biométrique** sur mobile (visage ou empreinte)
 - 🗂️ Gestion des **dossiers clients** avec formulaires adaptés à chaque type de dossier
 - 📎 Rattachement des **documents scannés**
+- 🤖 **Lecture par IA** des documents : extraction automatique des informations pour pré-remplir les formulaires
 - 📄 **Génération automatique de documents** Word et PDF pré-remplis (français et arabe)
 - 📊 **Tableau de bord** statistique
 - 🔔 **Notifications** d'échéances
@@ -25,7 +26,7 @@ Archivia remplace les archives papier et les dossiers dispersés d'un cabinet pa
 
 ## Technologies
 
-`Python` · `FastAPI` · `PostgreSQL` · `JavaScript` · `HTML/CSS` · `JWT` · `Génération DOCX/PDF` · `Tests automatisés`
+`Python` · `FastAPI` · `PostgreSQL` · `JavaScript` · `HTML/CSS` · `JWT` · `IA (extraction de documents)` · `Génération DOCX/PDF` · `Tests automatisés`
 
 ## Aperçu
 
